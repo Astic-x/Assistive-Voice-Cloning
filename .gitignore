@@ -1,0 +1,37 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+
+# Node.js
+node_modules/
+
+# Audio data, generated audio, voice profiles, model weights
+data/torgo_raw/*
+data/processed_dsp/*
+data/voice_profiles/*
+data/synthesized/*
+data/torgo_standardized/*
+*.wav
+*.mp3
+*.pt
+*.pth
+*.bin
+*.onnx
+*.pkl
+*.npy
+
+# Keep empty folders and the subset manifest tracked
+!**/.gitkeep
+!data/subset_manifest.json
+# Small demo clips for the mentor/report may be committed here
+!docs/samples/*.wav
+
+# OS & IDE
+.DS_Store
+.vscode/

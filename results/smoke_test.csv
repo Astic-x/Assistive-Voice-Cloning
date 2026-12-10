@@ -1,0 +1,3 @@
+clone_wav,text,hypothesis,wer,substitutions,deletions,insertions,ref_words,speaker_similarity,duration_s,whisper_model
+data\synthesized\dysarthric_multi_hello.wav,"Hello, this is a test of the assistive voice cloning system.",Hello. This is a test of the Assistive Voice Cloning System.,0.0,0,0,0,11,0.8725959970443816,5.386666666666667,base.en
+data\synthesized\control_multi_hello.wav,"Hello, this is a test of the assistive voice cloning system.","Hello, this is a test of the assist device cloning system.",0.18181818181818182,2,0,0,11,0.8041061987125661,9.472,base.en

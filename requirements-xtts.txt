@@ -1,0 +1,5 @@
+# Engine A: end-to-end zero-shot model (XTTS-v2 via the maintained coqui-tts fork).
+# Install requirements-base.txt first. If pip reports version conflicts,
+# use a separate virtual environment for this engine.
+coqui-tts[codec]
+six

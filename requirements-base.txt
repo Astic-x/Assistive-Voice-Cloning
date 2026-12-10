@@ -1,0 +1,28 @@
+# Shared by BOTH engines: API, DSP, evaluation. Install this first.
+# torch is NOT listed: on a CPU laptop install the small CPU build first:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+# After a working install run: pip freeze > requirements.lock.txt  (commit it)
+
+# Backend API
+fastapi
+uvicorn
+python-multipart
+
+# DSP & audio
+numpy>=1.24,<2.0      # relax only after both engines are confirmed to work with numpy 2
+scipy
+librosa
+soundfile
+praat-parselmouth
+
+# Evaluation (the fixed measuring stick: identical for both engines)
+faster-whisper        # CPU-friendly Whisper; use the tiny/base model
+jiwer                 # WER
+resemblyzer           # speaker-similarity embeddings. Windows: pip install webrtcvad-wheels FIRST
+# MCD uses librosa.sequence.dtw (already installed); no extra DTW package needed.
+
+# Experiments & tests
+pandas
+matplotlib
+tqdm
+pytest

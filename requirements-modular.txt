@@ -1,0 +1,4 @@
+# Engine B: modular stack (speaker encoder + synthesizer + vocoder).
+# Install requirements-base.txt first. Synthesizer/vocoder choice is still open;
+# see python_service/cloning/modular_engine.py. Use a separate venv if versions conflict.
+resemblyzer
